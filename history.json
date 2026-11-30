@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-15": [
-      "punchymoves",
-      "moogs-glow-up",
-      "tiny-takeover-x-punchy",
-      "capitals-a-monarchy-mod-for-mca-reborn",
-      "re-animal",
-      "kaleidoscope-deco",
-      "mmr-moogs-mineshafts-reimagined",
-      "wilder-flowers",
-      "grim-kingdoms-lost-structures-ruins",
-      "betternether-neoforge",
-      "3d-maps",
-      "sb-enchantment-effects"
-    ],
     "2026-11-16": [
       "smooth-loading-screen",
       "spawn-spires",
@@ -209,6 +195,20 @@
       "create-grappling-hooks",
       "epic-structures-igloo",
       "minecraft-but-chunks-are-random"
+    ],
+    "2026-11-30": [
+      "punchymoves",
+      "tellus",
+      "serene-shrubbery-fabric",
+      "prisma-craft",
+      "abyssal-decor",
+      "barnyard-buddies",
+      "powerborne-heroes",
+      "tiny-takeover-x-punchy",
+      "big-water",
+      "3d-maps",
+      "twixxels-stalker-port",
+      "lets-do-alpine-whispers"
     ]
   }
 }
