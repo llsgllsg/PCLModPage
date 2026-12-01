@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-16": [
-      "smooth-loading-screen",
-      "spawn-spires",
-      "grassier-grass",
-      "crop-critters",
-      "borninchaos",
-      "alexs-caves-unofficial-port",
-      "custom-glow-enchantment-outline",
-      "symbiote-a-bonding-experience",
-      "swinging-lanterns",
-      "penchant",
-      "dynamic-life-free-version",
-      "electroblobs-wizardry-redux"
-    ],
     "2026-11-17": [
       "vanilla-weather-plus",
       "inventory-interactions",
@@ -209,6 +195,20 @@
       "3d-maps",
       "twixxels-stalker-port",
       "lets-do-alpine-whispers"
+    ],
+    "2026-12-01": [
+      "smooth-loading-screen",
+      "modern-apple-cows",
+      "alexs-mobs-1.21.1",
+      "mmr-moogs-mineshafts-reimagined",
+      "grassier-grass",
+      "lets-do-hearth-timber",
+      "borninchaos",
+      "spawn-spires",
+      "grim-kingdoms-lost-structures-ruins",
+      "marvelous-menagerie-paradoxical",
+      "the-awakening",
+      "millager"
     ]
   }
 }
