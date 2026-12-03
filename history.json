@@ -1,33 +1,5 @@
 {
   "history": {
-    "2026-11-17": [
-      "vanilla-weather-plus",
-      "inventory-interactions",
-      "archies-dinosaurs",
-      "unusual-prehistory-2",
-      "villager-retaliation",
-      "f-tech-equipment",
-      "euphorics",
-      "dungeons-and-taverns-mineshaft-overhaul",
-      "better-fishing-system",
-      "block-pack",
-      "create-cosmonatics",
-      "stormies-spiders"
-    ],
-    "2026-11-18": [
-      "sable-cool-rain",
-      "apotheosis",
-      "olafs-relatively-placed-blocks",
-      "cobblesafari",
-      "ancient-remnants",
-      "simple-blood",
-      "create-bits-n-bobs",
-      "copper-overthrow",
-      "medieval-glass",
-      "alexs-mobs-continued",
-      "modest-magic",
-      "scavenger-mod"
-    ],
     "2026-11-19": [
       "light-dust",
       "jacaranda",
@@ -209,6 +181,20 @@
       "marvelous-menagerie-paradoxical",
       "the-awakening",
       "millager"
+    ],
+    "2026-12-03": [
+      "vanilla-weather-plus",
+      "swinging-lanterns",
+      "cobblesafari",
+      "ancient-remnants",
+      "archies-dinosaurs",
+      "immersive-gateways",
+      "alexs-caves-unofficial-port",
+      "btwce",
+      "block-pack",
+      "nyoldarria",
+      "nether-descent",
+      "olafs-relatively-placed-blocks"
     ]
   }
 }
