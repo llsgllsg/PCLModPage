@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-19": [
-      "light-dust",
-      "jacaranda",
-      "alpha-below",
-      "roaring",
-      "betterend-neoforge",
-      "one-dimension",
-      "cobblemon-trials-edition",
-      "street-art",
-      "puddles-floods",
-      "sizeable-foliage",
-      "nature-x-plus",
-      "two-dimensional-reloaded"
-    ],
     "2026-11-20": [
       "dannys-aot",
       "structures-mod",
@@ -195,6 +181,20 @@
       "nyoldarria",
       "nether-descent",
       "olafs-relatively-placed-blocks"
+    ],
+    "2026-12-04": [
+      "dungeons-and-taverns-mineshaft-overhaul",
+      "jacaranda",
+      "puddles-floods",
+      "create-bits-n-bobs",
+      "create-harmonics",
+      "inventory-interactions",
+      "alexs-mobs-continued",
+      "apotheosis",
+      "betternether-neoforge",
+      "scavenger-mod",
+      "betterend-neoforge",
+      "dynamic-life-free-version"
     ]
   }
 }
