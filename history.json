@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-20": [
-      "dannys-aot",
-      "structures-mod",
-      "accents",
-      "aperture-innovations",
-      "infernal-expansion-redux",
-      "not-enough-animations-emf-compat",
-      "disabilities",
-      "mannequins",
-      "kaleidoscope-cookery-refabricated",
-      "minepathy",
-      "tas",
-      "sky-archipelago"
-    ],
     "2026-11-21": [
       "create-deep-seas",
       "cool-rain-reforged",
@@ -195,6 +181,20 @@
       "scavenger-mod",
       "betterend-neoforge",
       "dynamic-life-free-version"
+    ],
+    "2026-12-05": [
+      "create-cosmonatics",
+      "nature-x-plus",
+      "custom-glow-enchantment-outline",
+      "sky-archipelago",
+      "re-animal",
+      "two-dimensional-reloaded",
+      "hellish-trials",
+      "mbs-moogs-bountiful-structures",
+      "electroblobs-wizardry-redux",
+      "accents",
+      "minepathy",
+      "infernal-expansion-redux"
     ]
   }
 }
