@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-21": [
-      "create-deep-seas",
-      "cool-rain-reforged",
-      "warrior-cats-events",
-      "shadow-drop",
-      "bbs-fs",
-      "viltrumite",
-      "lets-do-lilis-pottery",
-      "sable-create-aeronautics-collision-damage",
-      "wavify",
-      "ly-fishing-expansion",
-      "epic-structures-dungeons",
-      "animal-garden-western-gorilla"
-    ],
     "2026-11-22": [
       "antarchy",
       "nethermore",
@@ -195,6 +181,20 @@
       "accents",
       "minepathy",
       "infernal-expansion-redux"
+    ],
+    "2026-12-06": [
+      "inhabitants",
+      "epic-structures-dungeons",
+      "dannys-aot",
+      "copper-overthrow",
+      "villager-retaliation",
+      "railways-untold",
+      "viltrumite",
+      "penchant",
+      "not-enough-animations-emf-compat",
+      "aperture-innovations",
+      "lets-do-lilis-pottery",
+      "sable-cool-rain"
     ]
   }
 }
