@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-22": [
-      "antarchy",
-      "nethermore",
-      "cryptic-foes",
-      "handson-delight",
-      "naturalist-biomes-java",
-      "enchantments-expansion",
-      "aeroscapes-islands",
-      "classiccombined",
-      "creatures-of-petrichor",
-      "paintersinc",
-      "aeronautics-winds-and-weather",
-      "create-tracks-plus"
-    ],
     "2026-11-23": [
       "streams-reflowing",
       "matcha-flavoured",
@@ -195,6 +181,20 @@
       "aperture-innovations",
       "lets-do-lilis-pottery",
       "sable-cool-rain"
+    ],
+    "2026-12-07": [
+      "handson-delight",
+      "nethermore",
+      "create-tracks-plus",
+      "create-deep-seas",
+      "paradise_simulation",
+      "aeronautics-winds-and-weather",
+      "stupid-block-animations",
+      "origins-legacy",
+      "medieval-glass",
+      "shadow-drop",
+      "wavify",
+      "anti-smooth"
     ]
   }
 }
