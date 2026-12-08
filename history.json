@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-23": [
-      "streams-reflowing",
-      "matcha-flavoured",
-      "legendary-gemstones",
-      "the-roads-more-travelled",
-      "vs-hose-connectors",
-      "atmospheric-fauna",
-      "evil-hunter",
-      "fwa",
-      "the-five-nights-at-freddys-mod",
-      "ziplines-rezipped",
-      "dynamic-waters-realistic-flowing-rivers",
-      "gouge"
-    ],
     "2026-11-24": [
       "shine",
       "mielons-the-sift",
@@ -195,6 +181,20 @@
       "shadow-drop",
       "wavify",
       "anti-smooth"
+    ],
+    "2026-12-08": [
+      "fwa",
+      "naturalist-biomes-java",
+      "rustling-leaves",
+      "alexs-caves-continued",
+      "knots-and-rings",
+      "dynamic-waters-realistic-flowing-rivers",
+      "matcha-flavoured",
+      "one-dimension",
+      "simple-blood",
+      "better-fishing-system",
+      "f-tech-equipment",
+      "the-roads-more-travelled"
     ]
   }
 }
