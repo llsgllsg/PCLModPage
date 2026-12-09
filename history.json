@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-24": [
-      "shine",
-      "mielons-the-sift",
-      "create-aeronautics",
-      "unstable-generation",
-      "grim-kingdoms-lost-structures-ruins-vanilla-edition",
-      "untitledlog",
-      "paper_kite_manor",
-      "collapsing-caves",
-      "fangs-n-claws",
-      "monster-expansion",
-      "big-lost-city",
-      "immersive-horse-riding"
-    ],
     "2026-11-25": [
       "cobblemon-horizon-mons",
       "cirrus",
@@ -195,6 +181,20 @@
       "better-fishing-system",
       "f-tech-equipment",
       "the-roads-more-travelled"
+    ],
+    "2026-12-09": [
+      "shine",
+      "create-aeronautics",
+      "cryptic-foes",
+      "mielons-the-sift",
+      "alpha-below",
+      "moogs-glow-up",
+      "street-art",
+      "antarchy",
+      "bbs-fs",
+      "streams-reflowing",
+      "ancestral",
+      "ziplines-rezipped"
     ]
   }
 }
