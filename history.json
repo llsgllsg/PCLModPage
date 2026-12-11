@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-26": [
-      "random-crafts",
-      "creature-feature",
-      "terrain-diffusion",
-      "linear-bearing",
-      "portalmod",
-      "earth-and-water",
-      "bathymetry",
-      "ecliptic-seasons",
-      "vanilla-progression-chaos-cubed-edition",
-      "custom-glint",
-      "horrets-extended-megas-cobblemon",
-      "upgrade-items"
-    ],
     "2026-11-27": [
       "dreamshift",
       "verity-je-official",
@@ -195,6 +181,20 @@
       "sb-enchantment-effects",
       "cobblemon-horizon-mons",
       "evil-hunter"
+    ],
+    "2026-12-11": [
+      "paper_kite_manor",
+      "cult-of-azazel",
+      "monster-expansion",
+      "light-dust",
+      "room-for-two",
+      "capitals-a-monarchy-mod-for-mca-reborn",
+      "linear-bearing",
+      "portalmod",
+      "sable-create-aeronautics-collision-damage",
+      "upgrade-items",
+      "warrior-cats-events",
+      "terrain-diffusion"
     ]
   }
 }
