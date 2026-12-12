@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-27": [
-      "dreamshift",
-      "verity-je-official",
-      "spider-overhaul",
-      "create-electro-energetics",
-      "legendary-survival-overhaul",
-      "subterranean-wilderness-revival",
-      "kaleidoscopetavern",
-      "mebahels-creatures-draugr",
-      "create-aeroworks",
-      "pmweathercm1",
-      "vercte-satchels",
-      "overpacked"
-    ],
     "2026-11-28": [
       "hazen-n-stuff",
       "hedges-bestiary",
@@ -195,6 +181,20 @@
       "upgrade-items",
       "warrior-cats-events",
       "terrain-diffusion"
+    ],
+    "2026-12-12": [
+      "tas",
+      "verity-je-official",
+      "create-electro-energetics",
+      "aeroscapes-islands",
+      "kaleidoscopetavern",
+      "aeronautics-propeller-blur",
+      "bathymetry",
+      "fangs-n-claws",
+      "creature-feature",
+      "koopas-critters",
+      "kaleidoscope-tavern-refabricated",
+      "euphorics"
     ]
   }
 }
