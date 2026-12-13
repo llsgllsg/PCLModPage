@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-28": [
-      "hazen-n-stuff",
-      "hedges-bestiary",
-      "create-propulsion-simulated",
-      "aitk",
-      "immersive-pillagers",
-      "cobbledgacha",
-      "create-coasters-simulated",
-      "world-alive",
-      "book-of-dragons",
-      "elytra-contrails-mod",
-      "epic-structures-jungle-temples",
-      "extractrooms"
-    ],
     "2026-11-29": [
       "arcane-vortex",
       "aures-farmers-structures",
@@ -195,6 +181,20 @@
       "koopas-critters",
       "kaleidoscope-tavern-refabricated",
       "euphorics"
+    ],
+    "2026-12-13": [
+      "hedges-bestiary",
+      "legendary-survival-overhaul",
+      "cobbledgacha",
+      "world-alive",
+      "vanilla-progression-chaos-cubed-edition",
+      "legendary-gemstones",
+      "unstable-generation",
+      "dreamshift",
+      "elytra-contrails-mod",
+      "paintersinc",
+      "kiss-a-friend",
+      "hazen-n-stuff"
     ]
   }
 }
