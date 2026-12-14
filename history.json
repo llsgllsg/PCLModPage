@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-11-29": [
-      "arcane-vortex",
-      "aures-farmers-structures",
-      "beyond_the_skybox",
-      "playereactions",
-      "sengokujidaimod",
-      "dap-ur-homies",
-      "item-particles",
-      "soulbound-turnbattle",
-      "boss-companions",
-      "create-grappling-hooks",
-      "epic-structures-igloo",
-      "minecraft-but-chunks-are-random"
-    ],
     "2026-11-30": [
       "punchymoves",
       "tellus",
@@ -195,6 +181,20 @@
       "paintersinc",
       "kiss-a-friend",
       "hazen-n-stuff"
+    ],
+    "2026-12-14": [
+      "epic-structures-jungle-temples",
+      "soulbound-turnbattle",
+      "book-of-dragons",
+      "tempestra",
+      "vercte-satchels",
+      "dap-ur-homies",
+      "royalvariations",
+      "functionality",
+      "ecliptic-seasons",
+      "playereactions",
+      "vs-hose-connectors",
+      "create-warnautics"
     ]
   }
 }
