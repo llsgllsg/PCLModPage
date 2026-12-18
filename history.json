@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-03": [
-      "vanilla-weather-plus",
-      "swinging-lanterns",
-      "cobblesafari",
-      "ancient-remnants",
-      "archies-dinosaurs",
-      "immersive-gateways",
-      "alexs-caves-unofficial-port",
-      "btwce",
-      "block-pack",
-      "nyoldarria",
-      "nether-descent",
-      "olafs-relatively-placed-blocks"
-    ],
     "2026-12-04": [
       "dungeons-and-taverns-mineshaft-overhaul",
       "jacaranda",
@@ -195,6 +181,20 @@
       "create-propulsion-simulated",
       "tellus",
       "prisma-craft"
+    ],
+    "2026-12-18": [
+      "cobblesafari",
+      "archies-dinosaurs",
+      "olafs-relatively-placed-blocks",
+      "tiny-takeover-x-punchy",
+      "overpacked",
+      "the-silver-age",
+      "nyoldarria",
+      "ancient-remnants",
+      "subterranean-wilderness-revival",
+      "sizeable-foliage",
+      "vanilla-weather-plus",
+      "aures-farmers-structures"
     ]
   }
 }
