@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-04": [
-      "dungeons-and-taverns-mineshaft-overhaul",
-      "jacaranda",
-      "puddles-floods",
-      "create-bits-n-bobs",
-      "create-harmonics",
-      "inventory-interactions",
-      "alexs-mobs-continued",
-      "apotheosis",
-      "betternether-neoforge",
-      "scavenger-mod",
-      "betterend-neoforge",
-      "dynamic-life-free-version"
-    ],
     "2026-12-05": [
       "create-cosmonatics",
       "nature-x-plus",
@@ -195,6 +181,20 @@
       "sizeable-foliage",
       "vanilla-weather-plus",
       "aures-farmers-structures"
+    ],
+    "2026-12-19": [
+      "jacaranda",
+      "zelda-hyrule-terrors",
+      "epic-structures-igloo",
+      "inventory-interactions",
+      "extractrooms",
+      "marvelous-menagerie-paradoxical",
+      "puddles-floods",
+      "dungeons-and-taverns-mineshaft-overhaul",
+      "custom-glint",
+      "scavenger-mod",
+      "block-pack",
+      "beyond_the_skybox"
     ]
   }
 }
