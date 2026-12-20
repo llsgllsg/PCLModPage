@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-05": [
-      "create-cosmonatics",
-      "nature-x-plus",
-      "custom-glow-enchantment-outline",
-      "sky-archipelago",
-      "re-animal",
-      "two-dimensional-reloaded",
-      "hellish-trials",
-      "mbs-moogs-bountiful-structures",
-      "electroblobs-wizardry-redux",
-      "accents",
-      "minepathy",
-      "infernal-expansion-redux"
-    ],
     "2026-12-06": [
       "inhabitants",
       "epic-structures-dungeons",
@@ -195,6 +181,20 @@
       "scavenger-mod",
       "block-pack",
       "beyond_the_skybox"
+    ],
+    "2026-12-20": [
+      "alexs-mobs-continued",
+      "cats-dont-care",
+      "alexs-caves-unofficial-port",
+      "item-particles",
+      "two-dimensional-reloaded",
+      "advanced-weather",
+      "immersive-horse-riding",
+      "classiccombined",
+      "roaring",
+      "infernal-expansion-redux",
+      "gouge",
+      "behemoths"
     ]
   }
 }
