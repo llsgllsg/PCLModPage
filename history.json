@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-06": [
-      "inhabitants",
-      "epic-structures-dungeons",
-      "dannys-aot",
-      "copper-overthrow",
-      "villager-retaliation",
-      "railways-untold",
-      "viltrumite",
-      "penchant",
-      "not-enough-animations-emf-compat",
-      "aperture-innovations",
-      "lets-do-lilis-pottery",
-      "sable-cool-rain"
-    ],
     "2026-12-07": [
       "handson-delight",
       "nethermore",
@@ -195,6 +181,20 @@
       "infernal-expansion-redux",
       "gouge",
       "behemoths"
+    ],
+    "2026-12-21": [
+      "lets-do-lilis-pottery",
+      "viltrumite",
+      "aitk",
+      "aperture-innovations",
+      "railways-untold",
+      "electroblobs-wizardry-redux",
+      "epic-structures-dungeons",
+      "inhabitants",
+      "dannys-aot",
+      "hollowmarch",
+      "not-enough-animations-emf-compat",
+      "dynamic-life-free-version"
     ]
   }
 }
