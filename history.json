@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-07": [
-      "handson-delight",
-      "nethermore",
-      "create-tracks-plus",
-      "create-deep-seas",
-      "paradise_simulation",
-      "aeronautics-winds-and-weather",
-      "stupid-block-animations",
-      "origins-legacy",
-      "medieval-glass",
-      "shadow-drop",
-      "wavify",
-      "anti-smooth"
-    ],
     "2026-12-08": [
       "fwa",
       "naturalist-biomes-java",
@@ -195,6 +181,20 @@
       "hollowmarch",
       "not-enough-animations-emf-compat",
       "dynamic-life-free-version"
+    ],
+    "2026-12-22": [
+      "medieval-glass",
+      "create-tracks-plus",
+      "nethermore",
+      "the-five-nights-at-freddys-mod",
+      "create-harmonics",
+      "handson-delight",
+      "tiny-takeover-backport",
+      "accents",
+      "millager",
+      "create-deep-seas",
+      "modest-magic",
+      "weather-flux"
     ]
   }
 }
