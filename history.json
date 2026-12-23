@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-08": [
-      "fwa",
-      "naturalist-biomes-java",
-      "rustling-leaves",
-      "alexs-caves-continued",
-      "knots-and-rings",
-      "dynamic-waters-realistic-flowing-rivers",
-      "matcha-flavoured",
-      "one-dimension",
-      "simple-blood",
-      "better-fishing-system",
-      "f-tech-equipment",
-      "the-roads-more-travelled"
-    ],
     "2026-12-09": [
       "shine",
       "create-aeronautics",
@@ -195,6 +181,20 @@
       "create-deep-seas",
       "modest-magic",
       "weather-flux"
+    ],
+    "2026-12-23": [
+      "oppai",
+      "wavify",
+      "modern-apple-cows",
+      "serene-shrubbery-fabric",
+      "penchant",
+      "shadow-drop",
+      "dynamic-waters-realistic-flowing-rivers",
+      "sky-archipelago",
+      "rustling-leaves",
+      "aeronautics-winds-and-weather",
+      "the-roads-more-travelled",
+      "ragdoll-deaths"
     ]
   }
 }
