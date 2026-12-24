@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-09": [
-      "shine",
-      "create-aeronautics",
-      "cryptic-foes",
-      "mielons-the-sift",
-      "alpha-below",
-      "moogs-glow-up",
-      "street-art",
-      "antarchy",
-      "bbs-fs",
-      "streams-reflowing",
-      "ancestral",
-      "ziplines-rezipped"
-    ],
     "2026-12-10": [
       "outln.frombelowland",
       "impact-frames-pvp",
@@ -195,6 +181,20 @@
       "aeronautics-winds-and-weather",
       "the-roads-more-travelled",
       "ragdoll-deaths"
+    ],
+    "2026-12-24": [
+      "shine",
+      "create-aeronautics",
+      "fwa",
+      "minepathy",
+      "ancestral",
+      "antarchy",
+      "stupid-block-animations",
+      "villager-retaliation",
+      "knots-and-rings",
+      "mielons-the-sift",
+      "alpha-below",
+      "northbound"
     ]
   }
 }
