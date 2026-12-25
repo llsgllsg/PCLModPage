@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-10": [
-      "outln.frombelowland",
-      "impact-frames-pvp",
-      "grim-kingdoms-lost-structures-ruins-vanilla-edition",
-      "wonderland-jar",
-      "collapsing-caves",
-      "cool-rain-reforged",
-      "symbiote-a-bonding-experience",
-      "blocks-abound",
-      "cirrus",
-      "sb-enchantment-effects",
-      "cobblemon-horizon-mons",
-      "evil-hunter"
-    ],
     "2026-12-11": [
       "paper_kite_manor",
       "cult-of-azazel",
@@ -195,6 +181,20 @@
       "mielons-the-sift",
       "alpha-below",
       "northbound"
+    ],
+    "2026-12-25": [
+      "blocks-abound",
+      "betterend-neoforge",
+      "wonderland-jar",
+      "cirrus",
+      "cobblemon-horizon-mons",
+      "bbs-fs",
+      "streams-reflowing",
+      "one-dimension",
+      "outln.frombelowland",
+      "custom-glow-enchantment-outline",
+      "grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "better-fishing-system"
     ]
   }
 }
