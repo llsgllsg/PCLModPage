@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-11": [
-      "paper_kite_manor",
-      "cult-of-azazel",
-      "monster-expansion",
-      "light-dust",
-      "room-for-two",
-      "capitals-a-monarchy-mod-for-mca-reborn",
-      "linear-bearing",
-      "portalmod",
-      "sable-create-aeronautics-collision-damage",
-      "upgrade-items",
-      "warrior-cats-events",
-      "terrain-diffusion"
-    ],
     "2026-12-12": [
       "tas",
       "verity-je-official",
@@ -195,6 +181,20 @@
       "custom-glow-enchantment-outline",
       "grim-kingdoms-lost-structures-ruins-vanilla-edition",
       "better-fishing-system"
+    ],
+    "2026-12-26": [
+      "ziplines-rezipped",
+      "abyssal-decor",
+      "moogs-glow-up",
+      "random-crafts",
+      "create-cosmonautics",
+      "cult-of-azazel",
+      "paper_kite_manor",
+      "nether-descent",
+      "hellish-trials",
+      "apotheosis",
+      "room-for-two",
+      "upgrade-items"
     ]
   }
 }
