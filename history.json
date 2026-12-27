@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-12": [
-      "tas",
-      "verity-je-official",
-      "create-electro-energetics",
-      "aeroscapes-islands",
-      "kaleidoscopetavern",
-      "aeronautics-propeller-blur",
-      "bathymetry",
-      "fangs-n-claws",
-      "creature-feature",
-      "koopas-critters",
-      "kaleidoscope-tavern-refabricated",
-      "euphorics"
-    ],
     "2026-12-13": [
       "hedges-bestiary",
       "legendary-survival-overhaul",
@@ -195,6 +181,20 @@
       "apotheosis",
       "room-for-two",
       "upgrade-items"
+    ],
+    "2026-12-27": [
+      "terrain-diffusion",
+      "paradise_simulation",
+      "linear-bearing",
+      "capitals-a-monarchy-mod-for-mca-reborn",
+      "verity-je-official",
+      "biome-cleaner",
+      "symbiote-a-bonding-experience",
+      "tas",
+      "aeronautics-propeller-blur",
+      "immersive-pillagers",
+      "sable-cool-rain",
+      "origins-legacy"
     ]
   }
 }
