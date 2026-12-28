@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-13": [
-      "hedges-bestiary",
-      "legendary-survival-overhaul",
-      "cobbledgacha",
-      "world-alive",
-      "vanilla-progression-chaos-cubed-edition",
-      "legendary-gemstones",
-      "unstable-generation",
-      "dreamshift",
-      "elytra-contrails-mod",
-      "paintersinc",
-      "kiss-a-friend",
-      "hazen-n-stuff"
-    ],
     "2026-12-14": [
       "epic-structures-jungle-temples",
       "soulbound-turnbattle",
@@ -195,6 +181,20 @@
       "immersive-pillagers",
       "sable-cool-rain",
       "origins-legacy"
+    ],
+    "2026-12-28": [
+      "betternether-neoforge",
+      "cool-rain-reforged",
+      "kaleidoscopetavern",
+      "legendary-survival-overhaul",
+      "cobbledgacha",
+      "evil-hunter",
+      "elytra-contrails-mod",
+      "impact-frames-pvp",
+      "creature-feature",
+      "kiss-a-friend",
+      "dreamshift",
+      "world-alive"
     ]
   }
 }
