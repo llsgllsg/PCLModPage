@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-14": [
-      "epic-structures-jungle-temples",
-      "soulbound-turnbattle",
-      "book-of-dragons",
-      "tempestra",
-      "vercte-satchels",
-      "dap-ur-homies",
-      "royalvariations",
-      "functionality",
-      "ecliptic-seasons",
-      "playereactions",
-      "vs-hose-connectors",
-      "create-warnautics"
-    ],
     "2026-12-16": [
       "grim-kingdoms-lost-structures-ruins",
       "create-aeroworks",
@@ -195,6 +181,20 @@
       "kiss-a-friend",
       "dreamshift",
       "world-alive"
+    ],
+    "2026-12-29": [
+      "vs-hose-connectors",
+      "vercte-satchels",
+      "vanilla-progression-chaos-cubed-edition",
+      "euphorics",
+      "portalmod",
+      "create-electro-energetics",
+      "powerborne-heroes",
+      "light-dust",
+      "hedges-bestiary",
+      "monster-expansion",
+      "book-of-dragons",
+      "create-warnautics"
     ]
   }
 }
