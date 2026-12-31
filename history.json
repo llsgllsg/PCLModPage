@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-16": [
-      "grim-kingdoms-lost-structures-ruins",
-      "create-aeroworks",
-      "spawn-spires",
-      "create-coasters-simulated",
-      "where-winds-blow",
-      "mmr-moogs-mineshafts-reimagined",
-      "the-awakening",
-      "big-lost-city",
-      "alexs-mobs-1.21.1",
-      "animal-garden-crocodile",
-      "earth-and-water",
-      "3d-maps"
-    ],
     "2026-12-17": [
       "twixxels-stalker-port",
       "grassier-grass",
@@ -209,6 +195,20 @@
       "copper-overthrow",
       "nature-x-plus",
       "ecliptic-seasons"
+    ],
+    "2026-12-31": [
+      "legendary-gemstones",
+      "create-coasters-simulated",
+      "spawn-spires",
+      "alexs-mobs-1.21.1",
+      "meccha-crafteleon",
+      "create-aeroworks",
+      "create-grappling-hooks",
+      "earth-and-water",
+      "neo-origins",
+      "royalvariations",
+      "bits-n-tracks-ce",
+      "big-lost-city"
     ]
   }
 }
