@@ -1,19 +1,5 @@
 {
   "history": {
-    "2026-12-17": [
-      "twixxels-stalker-port",
-      "grassier-grass",
-      "big-water",
-      "sengokujidaimod",
-      "borninchaos",
-      "spider-overhaul",
-      "smooth-loading-screen",
-      "punchymoves",
-      "boss-companions",
-      "create-propulsion-simulated",
-      "tellus",
-      "prisma-craft"
-    ],
     "2026-12-18": [
       "cobblesafari",
       "archies-dinosaurs",
@@ -209,6 +195,20 @@
       "royalvariations",
       "bits-n-tracks-ce",
       "big-lost-city"
+    ],
+    "2027-01-01": [
+      "hazen-n-stuff",
+      "simple-blood",
+      "smooth-loading-screen",
+      "punchymoves",
+      "create-propulsion-simulated",
+      "collapsing-caves",
+      "tellus",
+      "grassier-grass",
+      "paintersinc",
+      "anti-smooth",
+      "mmr-moogs-mineshafts-reimagined",
+      "fangs-n-claws"
     ]
   }
 }
